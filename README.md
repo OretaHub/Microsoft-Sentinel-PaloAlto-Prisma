@@ -1,0 +1,1 @@
+# Microsoft-Sentinel-PaloAlto-Prisma
